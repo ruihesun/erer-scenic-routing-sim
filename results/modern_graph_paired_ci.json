@@ -1,0 +1,38 @@
+{
+  "agcrn_style_baseline": {
+    "n_per_seed": 3220,
+    "gb_mae": 6.758540550241719,
+    "baseline_mae": 7.0543651983604665,
+    "baseline_mae_sd": 0.22675436783738767,
+    "baseline_rmse_mean": 9.640666666666668,
+    "baseline_rmse_sd": 0.450778774271076,
+    "diff_mae_base_minus_gb": 0.29582464811874765,
+    "cluster_dayslot_ci95_t": 0.1728135647006797,
+    "lo_t": 0.12301108341806793,
+    "hi_t": 0.46863821281942736,
+    "G": 230,
+    "per_seed_mae": {
+      "7": 6.9236,
+      "11": 6.9233,
+      "19": 7.3162
+    }
+  },
+  "graph_wavenet_style_baseline": {
+    "n_per_seed": 3220,
+    "gb_mae": 6.758540550241719,
+    "baseline_mae": 6.887522724696568,
+    "baseline_mae_sd": 0.11406739236083178,
+    "baseline_rmse_mean": 9.515533333333334,
+    "baseline_rmse_sd": 0.2117013541131304,
+    "diff_mae_base_minus_gb": 0.12898217445484886,
+    "cluster_dayslot_ci95_t": 0.16441054765291535,
+    "lo_t": -0.03542837319806649,
+    "hi_t": 0.29339272210776424,
+    "G": 230,
+    "per_seed_mae": {
+      "7": 6.8852,
+      "11": 6.7746,
+      "19": 7.0027
+    }
+  }
+}
