@@ -1,0 +1,42 @@
+{
+  "Peak": {
+    "Det. prediction Top-3": {
+      "ovl_k_mean": 27.31,
+      "ovl_k_ci95": 1.51,
+      "wait_mean": 0.09,
+      "peak_rho_mean": 1.028,
+      "prio_util_mean": 0.892,
+      "paired_erer_top3_vs_this_k": 0.52,
+      "paired_ci95_k": 0.36
+    },
+    "Current-state Top-3": {
+      "ovl_k_mean": 27.46,
+      "ovl_k_ci95": 1.48,
+      "wait_mean": 0.09,
+      "peak_rho_mean": 1.042,
+      "prio_util_mean": 0.892,
+      "paired_erer_top3_vs_this_k": 0.67,
+      "paired_ci95_k": 0.44
+    }
+  },
+  "Upper-surge": {
+    "Det. prediction Top-3": {
+      "ovl_k_mean": 146.86,
+      "ovl_k_ci95": 1.91,
+      "wait_mean": 21.89,
+      "peak_rho_mean": 2.977,
+      "prio_util_mean": 0.892,
+      "paired_erer_top3_vs_this_k": 67.87,
+      "paired_ci95_k": 0.9
+    },
+    "Current-state Top-3": {
+      "ovl_k_mean": 73.78,
+      "ovl_k_ci95": 2.14,
+      "wait_mean": 6.72,
+      "peak_rho_mean": 2.211,
+      "prio_util_mean": 0.88,
+      "paired_erer_top3_vs_this_k": -5.21,
+      "paired_ci95_k": 1.25
+    }
+  }
+}
